@@ -409,7 +409,7 @@ header{background:rgba(255,255,255,.95)}
 .cartbtn{font-family:Outfit,sans-serif;min-height:44px}
 /* kylskåpet */
 .stage{height:320vh;background:var(--natt)}
-.stage .pin{background:var(--natt);--pw:clamp(300px,42vw,660px);--bas:calc(50% + 2vh + var(--pw)*.3)}
+.stage .pin{background:var(--natt);--pw:clamp(300px,40vw,560px);--bas:calc(50% + 2vh + var(--pw)*.3)}
 .prod{width:var(--pw)}.prod-in{animation:none}
 .kyl{position:absolute;inset:0;z-index:1;background:linear-gradient(#fff,#EFF7F9 45%,#D3E5EA);overflow:hidden}
 .kyl i{position:absolute;display:block}
@@ -445,12 +445,14 @@ header{background:rgba(255,255,255,.95)}
 .hur h2{margin-bottom:clamp(2rem,4vw,3.5rem)}
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(.8rem,1.4vw,1.25rem)}
 .bento article{position:relative;border-radius:24px;overflow:hidden;min-height:20rem;background:var(--natt);color:#fff;display:flex;align-items:flex-end}
-.bento img,.bento video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bento img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bento article>div{position:relative;width:100%;padding:5rem 1.7rem 1.6rem;background:linear-gradient(transparent,rgba(8,14,16,.82) 55%)}
-.bento h3{color:#fff;font-size:clamp(1.5rem,2.3vw,2.1rem);margin-bottom:.4rem}.bento b{display:block;font-weight:700;font-size:clamp(3.4rem,6vw,5.4rem);line-height:.95;letter-spacing:-.05em}
+.bento h3{color:#fff;font-size:clamp(1.5rem,2.3vw,2.1rem);margin-bottom:.4rem}.bento b{display:block;font-weight:700;font-size:clamp(3.4rem,6vw,5.4rem);line-height:1.2;letter-spacing:-.05em}
 .b1{grid-column:span 7;grid-row:span 2;min-height:44rem!important}.b2,.b3{grid-column:span 5}.b4,.b5,.b6{grid-column:span 4}
-.bento .b3{background:linear-gradient(#fff,var(--is2));color:var(--dgrey);align-items:flex-start;box-shadow:inset 0 0 0 1px var(--lgrey)}
-.bento .b3>div{background:none;padding:1.7rem}.bento .b3 h3{color:var(--black)}.bento .b3 img{inset:auto 12% 9% 12%;width:76%;height:auto;object-fit:contain}
+.bento .b2{background:linear-gradient(#fff,var(--is2));color:var(--dgrey);align-items:flex-start;box-shadow:inset 0 0 0 1px var(--lgrey)}
+.bento .b2>div{background:none;padding:1.7rem}.bento .b2 h3{color:var(--black)}.bento .b2 img{inset:auto 14% 8% 14%;width:72%;height:auto;object-fit:contain}
+/* visar bara den översta bilden i kollaget */
+.bento .b3 img{inset:0 auto auto 50%;height:226%;width:auto;max-width:none;transform:translateX(-50%)}
 /* köp */
 .kopa{background:var(--is)}
 .kopa .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
@@ -518,10 +520,10 @@ footer{background:var(--natt)}
   </div>
   <div class="shd" aria-hidden="true"></div>
   <div class="prod"><div class="prod-in"><div class="pv">
-   <img class="a" src="bilder/prod-sned.webp" alt="FreshFixer i rostfritt stål" width="717" height="494" fetchpriority="high">
-   <img src="bilder/prod-staende.webp" alt="" width="802" height="1271">
+   <img class="a" src="bilder/prod-sned.webp" alt="FreshFixer i rostfritt stål" width="537" height="370" fetchpriority="high">
+   <img src="bilder/prod-staende.webp" alt="" width="559" height="886">
    <img src="bilder/prod-oppen.webp" alt="" width="760" height="378">
-   <img src="bilder/prod-fram.webp" alt="" width="762" height="336">
+   <img src="bilder/prod-fram.webp" alt="" width="567" height="250">
   </div></div></div>
   <ul class="cos">
    <li class="co c1"><b>Rostfritt stål</b>Laserskuret hos Optimel i Uppsala.</li>
@@ -535,7 +537,7 @@ footer{background:var(--natt)}
 
 <section class="film dark" id="film">
  <div class="wrap"><h2 class="rv">Dörren öppnas och löken hälsar först.</h2><p class="lead rv">Se på 48 sekunder varför vi gjorde FreshFixer och hur den fungerar.</p></div>
- <div class="spelare"><video id="ffilm" preload="none" playsinline poster="bilder/film-start.webp" width="1280" height="720" aria-label="Film om FreshFixer"><source src="film/freshfixer.mp4" type="video/mp4"></video><button id="fplay" type="button"><span><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Spela filmen</span></button></div>
+ <div class="spelare"><video id="ffilm" preload="none" playsinline poster="bilder/galleri-3.jpg" width="1280" height="720" aria-label="Film om FreshFixer"><source src="film/freshfixer.mp4" type="video/mp4"></video><button id="fplay" type="button"><span><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Spela filmen</span></button></div>
 </section>
 
 <section class="hur" id="sa-fungerar-det">
@@ -543,8 +545,8 @@ footer{background:var(--natt)}
   <h2 class="rv">Så fungerar det.</h2>
   <div class="bento">
    <article class="b1"><img src="bilder/filterpase.jpg" alt="Filterpåse med ett fack zeolit och ett fack aktivt kol" width="1000" height="1250" loading="lazy"><div><h3>Två material, en påse</h3><p>Luften går genom hålen i stålet. Kolet och zeoliten hjälper till att adsorbera lukt och en del av de mognadsgaser som frukt och grönt bildar.</p></div></article>
-   <article class="b2"><video id="fbyt" muted loop playsinline preload="none" poster="bilder/byt-filter.webp" width="900" height="720" aria-label="Två händer skjuter ihop behållaren med en ny filterpåse i"><source src="film/byt-filter.mp4" type="video/mp4"></video><div><h3>Byt på några sekunder</h3><p>Lägg i en ny påse varannan månad och skjut ihop.</p></div></article>
-   <article class="b3"><div><h3>Får plats på hyllan</h3><p>Cirka 100 × 90 × 30 mm. Ingen el, inga knappar.</p></div><img src="bilder/prod-fram.webp" alt="FreshFixer framifrån" width="762" height="336" loading="lazy"></article>
+   <article class="b2"><div><h3>Byt på några sekunder</h3><p>Dra ut lådan, lägg i en ny påse varannan månad och skjut ihop.</p></div><img src="bilder/prod-oppen.webp" alt="FreshFixer med utdragen låda" width="760" height="378" loading="lazy"></article>
+   <article class="b3"><img src="bilder/galleri-4.jpg" alt="FreshFixer från tre vinklar" width="1400" height="933" loading="lazy"><div><h3>Får plats på hyllan</h3><p>Cirka 100 × 90 × 30 mm. Ingen el, inga knappar.</p></div></article>
    <article class="b4"><img src="bilder/kol.jpg" alt="Aktivt kol i små stavar" width="800" height="800" loading="lazy"><div><b>55 g</b><p>aktivt kol med porös yta</p></div></article>
    <article class="b5"><img src="bilder/zeolit.jpg" alt="Zeolit som granulat" width="800" height="800" loading="lazy"><div><b>15 g</b><p>zeolit mot fukt och lukt</p></div></article>
    <article class="b6"><img src="bilder/forpackning.jpg" alt="FreshFixer och filterpåse i kartong" width="1200" height="800" loading="lazy"><div><h3>Allt i en kartong</h3><p>Behållare och första filtret.</p></div></article>
@@ -1067,7 +1069,7 @@ var v0=get();if(v0)boot(v0);else if(need)show(true,false);
 })();</script>
 <script>(function(){
 /* film: laddas först när besökaren trycker på play */
-var d=document,v=d.getElementById("ffilm"),b=d.getElementById("fplay"),k=d.getElementById("fbyt"),sagt={};
+var d=document,v=d.getElementById("ffilm"),b=d.getElementById("fplay"),sagt={};
 function t(e,p){if(sagt[e+(p.percent||"")])return;sagt[e+(p.percent||"")]=1;if(window.ffTrack)window.ffTrack(e,p)}
 var info={video_title:"FreshFixer 48 s",video_provider:"freshfix.se"};
 function med(x){var o={};for(var i in info)o[i]=info[i];for(i in x)o[i]=x[i];return o}
@@ -1075,8 +1077,6 @@ b.addEventListener("click",function(){v.controls=true;b.hidden=true;v.play();v.f
 v.addEventListener("playing",function(){t("video_start",med({}))});
 v.addEventListener("timeupdate",function(){if(!v.duration)return;var p=v.currentTime/v.duration*100;[25,50,75].forEach(function(n){if(p>=n)t("video_progress",med({percent:n}))})});
 v.addEventListener("ended",function(){t("video_complete",med({}))});
-/* den korta slingan spelar bara när den syns */
-if(!matchMedia("(prefers-reduced-motion: reduce)").matches)new IntersectionObserver(function(e){if(e[0].isIntersecting){var p=k.play();if(p)p.catch(function(){})}else k.pause()},{threshold:.4}).observe(k);
 /* mätning: besökaren har sett köpdelen */
 var kop=new IntersectionObserver(function(e){if(!e[0].isIntersecting||!window.ffTrack)return;kop.disconnect();window.ffTrack("view_item",{currency:"SEK",value:349,items:[{item_id:"FF-1",item_name:"FreshFixer",price:349,quantity:1}]})},{threshold:.1});
 kop.observe(d.getElementById("produkt"));
