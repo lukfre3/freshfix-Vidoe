@@ -1,5 +1,5 @@
 /* Delas av kopvillkor.html och angra.html */
-:root{--blue:#727F66;--lgrey:#E8E8E6;--dgrey:#34383B;--black:#171717;--white:#FAFAF8;color-scheme:light}
+:root{--blue:#E6007E;--lgrey:#E6F0F3;--dgrey:#33424A;--black:#0D1417;--white:#fff;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--white);color:var(--dgrey);font:400 1.02rem/1.6 Questrial,system-ui,sans-serif}
 a{color:inherit;text-underline-offset:3px}

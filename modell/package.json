@@ -1,0 +1,1 @@
+{"name":"freshfixer-modell","private":true,"type":"module","scripts":{"bygg":"esbuild freshfixer3d.js --bundle --minify --format=iife --target=es2020 --outfile=../one.com/modell.js"},"dependencies":{"esbuild":"^0.28.2","three":"^0.170.0"}}
