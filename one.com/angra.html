@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ångra avtalet här | FreshFix</title>
+<meta name="description" content="Ångra ditt köp hos FreshFix. Du behöver inte säga varför och får ett mottagningsbevis via e-post.">
+<link rel="icon" href="favicon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@800;900&family=Questrial&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sidor.css">
+</head>
+<body>
+<header class="topp"><div><a class="namn" href="index.html">FreshFix</a><a href="index.html">Till butiken</a></div></header>
+<main>
+<noscript><p class="ruta">Formuläret behöver JavaScript. Du kan ångra köpet genom att mejla <a href="mailto:uf.freshfix@gmail.com">uf.freshfix@gmail.com</a> eller använda <a href="kopvillkor.html#blankett">ångerblanketten</a>.</p></noscript>
+
+<form id="steg1" novalidate>
+ <h1 tabindex="-1">Ångra avtalet här</h1>
+ <p class="lead">Du kan ångra köpet inom 14 dagar från att du fick varan. Du behöver inte säga varför.</p>
+ <label for="namn">Namn</label>
+ <input type="text" id="namn" autocomplete="name" maxlength="80" aria-describedby="f-namn"><p class="fel" id="f-namn" role="alert"></p>
+ <label for="avtal">Ordernummer</label>
+ <input type="text" id="avtal" autocomplete="off" maxlength="200" aria-describedby="h-avtal f-avtal">
+ <p class="hj" id="h-avtal">Det börjar med FF och står i mejlet om din beställning. Hittar du det inte? Skriv vad du köpte och när.</p><p class="fel" id="f-avtal" role="alert"></p>
+ <fieldset><legend>Vad vill du ångra?</legend>
+  <label class="val"><input type="radio" name="omf" value="hela" checked>Hela köpet</label>
+  <label class="val"><input type="radio" name="omf" value="del">En del av köpet</label>
+ </fieldset>
+ <div id="delruta" hidden><label for="del">Vilka varor vill du ångra?</label>
+ <input type="text" id="del" maxlength="300" placeholder="Till exempel 1 filterpaket" aria-describedby="f-del"><p class="fel" id="f-del" role="alert"></p></div>
+ <label for="epost">E-post för mottagningsbeviset</label>
+ <input type="email" id="epost" autocomplete="email" maxlength="120" aria-describedby="h-epost f-epost">
+ <p class="hj" id="h-epost">Vi skickar beviset hit som ett mejl. Du kan också ladda ner det när du är klar.</p><p class="fel" id="f-epost" role="alert"></p>
+ <div class="rad"><button class="btn p" type="submit">Fortsätt</button></div>
+ <p class="hj">Vi använder uppgifterna för att hantera att du ångrar köpet. <a href="index.html#integritet">Läs om personuppgifter</a>. Är det fel på varan? Läs om <a href="kopvillkor.html#reklamation">reklamation</a> i stället.</p>
+</form>
+
+<section id="steg2" hidden>
+ <h1 tabindex="-1">Stämmer det här?</h1>
+ <p>Inget är skickat än. Köpet ångras när du trycker på knappen.</p>
+ <div class="ruta"><dl id="koll"></dl></div>
+ <div class="rad"><button class="btn p" type="button" id="skicka">Bekräfta att jag ångrar köpet</button><button class="btn" type="button" id="andra">Ändra uppgifter</button></div>
+</section>
+
+<section id="klar" hidden>
+ <h1 tabindex="-1">Vi har tagit emot ditt meddelande</h1>
+ <p class="lead" id="klartext"></p>
+ <div class="ruta"><dl><dt>Mottaget</dt><dd id="tid"></dd></dl><p id="beviset" style="white-space:pre-wrap;overflow-wrap:anywhere"></p></div>
+ <div class="rad"><button class="btn p" type="button" id="ladda">Ladda ner beviset</button><a class="btn" href="kopvillkor.html#angerratt">Så skickar du tillbaka varan</a></div>
+</section>
+
+<section id="miss" hidden>
+ <h1 tabindex="-1">Meddelandet kom inte fram</h1>
+ <p class="lead">Något gick fel hos oss. Köpet är inte ångrat via sidan än. Försök igen, eller mejla texten här nedanför till <a id="mejla" href="#">uf.freshfix@gmail.com</a>. Skickar du mejlet inom ångerfristen räknas det.</p>
+ <div class="ruta" id="misstext" style="white-space:pre-wrap;overflow-wrap:anywhere"></div>
+ <div class="rad"><button class="btn p" type="button" id="igen">Försök igen</button><a class="btn" id="mejla2" href="#">Öppna mejlet</a></div>
+</section>
+</main>
+<footer class="fot"><div><p><a href="index.html">FreshFix UF</a> · <a href="kopvillkor.html">Köpvillkor</a> · <a href="kopvillkor.html#blankett">Ångerblankett</a></p></div></footer>
+<script>
+(function(){
+var d=document,$=function(i){return d.getElementById(i)},E="uf.freshfix@gmail.com",bevis="",upptagen=false;
+var FEL={namn:"Skriv ditt namn.",avtal:"Skriv ordernumret, eller vad du köpte och när.",del:"Skriv vilka varor du vill ångra.",epost:"Kontrollera e-postadressen, till exempel namn@exempel.se."};
+function v(i){return $(i).value.replace(/\s+/g," ").trim()}
+function hela(){return d.querySelector('input[name="omf"]:checked').value=="hela"}
+function ok(i){var t=v(i);if(/:\/\/|www\./i.test(t))return false;
+ return i=="namn"?t.length>=2:i=="avtal"?t.length>=3:i=="del"?hela()||t.length>0:/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(t)}
+function visaFel(i,fel){$("f-"+i).textContent=fel?FEL[i]:"";$(i).setAttribute("aria-invalid",!!fel)}
+function visa(i){["steg1","steg2","klar","miss"].forEach(function(s){$(s).hidden=s!=i});$(i).querySelector("h1").focus({preventScroll:true});scrollTo(0,0)}
+function text(){return"Hej FreshFix UF!\n\nJag meddelar härmed att jag frånträder mitt köpeavtal.\n\nNamn: "+v("namn")+"\nAvtal: "+v("avtal")+"\nÅngrar: "+(hela()?"hela köpet":v("del"))+"\nE-post: "+v("epost")}
+Object.keys(FEL).forEach(function(i){$(i).addEventListener("input",function(){if($("f-"+i).textContent)visaFel(i,!ok(i))})});
+d.querySelectorAll('input[name="omf"]').forEach(function(r){r.addEventListener("change",function(){$("delruta").hidden=hela();if(hela())visaFel("del",false)})});
+$("delruta").hidden=hela();
+$("steg1").addEventListener("submit",function(e){e.preventDefault();var f=null;
+ ["namn","avtal","del","epost"].forEach(function(i){var fel=!ok(i);visaFel(i,fel);if(fel&&!f)f=$(i)});
+ if(f){f.focus();return}
+ var k=$("koll");k.textContent="";
+ [["Namn",v("namn")],["Avtal",v("avtal")],["Du ångrar",hela()?"Hela köpet":v("del")],["Mottagningsbevis via e-post till",v("epost")]].forEach(function(r){
+  var a=d.createElement("dt"),b=d.createElement("dd");a.textContent=r[0];b.textContent=r[1];k.appendChild(a);k.appendChild(b)});
+ visa("steg2")});
+$("andra").onclick=function(){visa("steg1")};
+function miss(){$("misstext").textContent=text();$("mejla").href=$("mejla2").href="mailto:"+E+"?subject="+encodeURIComponent("Ångrar köp "+v("avtal"))+"&body="+encodeURIComponent(text());visa("miss")}
+function skicka(){if(upptagen)return;upptagen=true;var b=[$("skicka"),$("igen"),$("andra")];b.forEach(function(x){x.disabled=true});
+ var a=new AbortController(),t=setTimeout(function(){a.abort()},20000);
+ fetch("api/anger.php",{method:"POST",signal:a.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({namn:v("namn"),avtal:v("avtal"),omfattning:hela()?"hela":"del",del:hela()?"":v("del"),epost:v("epost")})})
+ .then(function(r){return r.json()}).then(function(j){
+  if(j.ok!==true){if(FEL[j.kod]){visa("steg1");visaFel(j.kod,true);$(j.kod).focus()}else miss();return}
+  bevis=j.bevis;$("tid").textContent=j.mottaget;$("beviset").textContent=bevis;
+  $("klartext").textContent=j.kundmejl?"Vi har skickat ett mottagningsbevis till "+v("epost")+". Titta i skräpposten om du inte ser det.":"Mottagningsbeviset gick inte att mejla. Ladda ner det här, så skickar vi det också till dig.";
+  visa("klar")}).catch(miss).then(function(){clearTimeout(t);upptagen=false;b.forEach(function(x){x.disabled=false})})}
+$("skicka").onclick=$("igen").onclick=skicka;
+$("ladda").onclick=function(){var a=d.createElement("a"),u=URL.createObjectURL(new Blob(["\ufeff"+bevis.replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"}));a.href=u;a.download="mottagningsbevis-freshfix.txt";a.click();setTimeout(function(){URL.revokeObjectURL(u)},1000)};
+})();
+</script>
+</body>
+</html>

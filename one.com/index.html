@@ -333,6 +333,10 @@ footer .pv ul{display:block;list-style:disc;padding-left:1.2rem;margin:0 0 .8rem
 @media(max-width:980px){nav.open{max-height:560px}}
 @media(min-width:981px) and (max-width:1200px){nav ul{gap:1.25rem}nav a{font-size:.86rem}.cartbtn{margin-left:1rem}}
 
+/* ===== köpvillkor och ånger ===== */
+.villk{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin-top:2.5rem}.villk a:not(.btn){text-decoration:underline;text-underline-offset:3px}footer .villk .btn{color:var(--white);border-color:var(--white)}footer .villk .btn:hover{background:var(--white);color:var(--black)}
+.angr{background:#eef0ea;border-left:3px solid var(--blue);padding:.8rem 1rem;margin-bottom:1rem}.angr a{font-weight:600;color:var(--black)}
+
 /* ===== påminnelse ===== */
 .rem{margin:1.2rem 0 0;padding:1rem;border:1px dashed var(--blue);border-radius:8px;background:#eef0ea}
 .rem-on{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer;color:var(--black)}.rem-on input{width:22px;height:22px;margin:.05rem 0 0;flex:none;accent-color:var(--blue)}
@@ -588,7 +592,7 @@ footer{background:var(--natt)}
  </div>
 </section>
 
-<section class="faq" id="faq" data-bg="#E8E8E6"><div class="wrap"><h2 class="rv">Vanliga frågor.</h2><div class="accs rv" data-d=".1" style="max-width:52rem"><details class="acc"><summary>Vad ingår när jag köper FreshFixer?</summary><p>Du får en behållare i rostfritt stål och ett utbytbart filter med 55 g aktivt kol och 15 g zeolit. Varje FreshFixer levereras i en kartongförpackning.</p></details><details class="acc"><summary>Vad gör aktivt kol och zeolit?</summary><p>Aktivt kol och zeolit hjälper till att adsorbera oönskade lukter och en del av de mognadsgaser som frukt och grönsaker bildar.</p></details><details class="acc"><summary>Hur placerar jag FreshFixer?</summary><p>FreshFixer är utformad för att ligga i kylskåpet. Ventilationshålen gör att luften kan passera genom behållaren.</p></details><details class="acc"><summary>Hur ofta ska jag byta filter?</summary><p>Vi rekommenderar filterbyte varannan månad för att behålla effekten.</p></details><details class="acc"><summary>Hur byter jag filter?</summary><p>Du byter ut filterpåsen, sätter tillbaka den i behållaren och fortsätter använda samma FreshFixer. Du behöver alltså inte köpa en helt ny produkt.</p></details><details class="acc"><summary>Hur köper jag nya filter?</summary><p>Lägg ett filterpaket i varukorgen. Du får 3 filterpåsar för 179 kr, vilket räcker i ungefär sex månader om du byter varannan månad. När du betalar kan du kryssa i att du vill bli påmind om filterbyte varannan månad, via e-post eller SMS.</p></details><details class="acc"><summary>Var tillverkas FreshFixer?</summary><p>Behållaren tillverkas av rostfritt stål hos Optimel i Uppsala. Vi fyller filtret, monterar, kvalitetskontrollerar och paketerar själva.</p></details><details class="acc"><summary>Vad kostar frakten?</summary><p>Frakten kostar 69 kr. Vid beställning över 500 kr är frakten gratis.</p></details><details class="acc"><summary>Hur betalar jag?</summary><p>Du betalar med Swish. Lägg FreshFixer eller ett filterpaket i varukorgen, fyll i dina uppgifter och följ stegen. Vi bekräftar din order när vi har sett betalningen.</p></details><details class="acc"><summary>Hur gör jag en retur?</summary><p>Tryck på Retur i menyn, fyll i ordernummer, namn och e-post och skicka förfrågan till oss. Vi svarar med hur du skickar tillbaka produkten.</p></details><details class="acc"><summary>Hur kontaktar jag er?</summary><p>Mejla uf.freshfix@gmail.com eller skriv till oss på Instagram: @freshfix.uf.</p></details></div><div class="faqbuy rv"><p><b>Redo för ett fräschare kylskåp?</b> Fri frakt över 500 kr och 14 dagars ångerrätt.</p><div class="acts"><button class="btn p add" data-k="ff" type="button">Köp FreshFixer – 349 kr</button><button class="btn s add-bundle" type="button">Startpaket – 528 kr</button></div></div></div></section>
+<section class="faq" id="faq" data-bg="#E8E8E6"><div class="wrap"><h2 class="rv">Vanliga frågor.</h2><div class="accs rv" data-d=".1" style="max-width:52rem"><details class="acc"><summary>Vad ingår när jag köper FreshFixer?</summary><p>Du får en behållare i rostfritt stål och ett utbytbart filter med 55 g aktivt kol och 15 g zeolit. Varje FreshFixer levereras i en kartongförpackning.</p></details><details class="acc"><summary>Vad gör aktivt kol och zeolit?</summary><p>Aktivt kol och zeolit hjälper till att adsorbera oönskade lukter och en del av de mognadsgaser som frukt och grönsaker bildar.</p></details><details class="acc"><summary>Hur placerar jag FreshFixer?</summary><p>FreshFixer är utformad för att ligga i kylskåpet. Ventilationshålen gör att luften kan passera genom behållaren.</p></details><details class="acc"><summary>Hur ofta ska jag byta filter?</summary><p>Vi rekommenderar filterbyte varannan månad för att behålla effekten.</p></details><details class="acc"><summary>Hur byter jag filter?</summary><p>Du byter ut filterpåsen, sätter tillbaka den i behållaren och fortsätter använda samma FreshFixer. Du behöver alltså inte köpa en helt ny produkt.</p></details><details class="acc"><summary>Hur köper jag nya filter?</summary><p>Lägg ett filterpaket i varukorgen. Du får 3 filterpåsar för 179 kr, vilket räcker i ungefär sex månader om du byter varannan månad. När du betalar kan du kryssa i att du vill bli påmind om filterbyte varannan månad, via e-post eller SMS.</p></details><details class="acc"><summary>Var tillverkas FreshFixer?</summary><p>Behållaren tillverkas av rostfritt stål hos Optimel i Uppsala. Vi fyller filtret, monterar, kvalitetskontrollerar och paketerar själva.</p></details><details class="acc"><summary>Vad kostar frakten?</summary><p>Frakten kostar 69 kr. Vid beställning över 500 kr är frakten gratis.</p></details><details class="acc"><summary>Hur betalar jag?</summary><p>Du betalar med Swish. Lägg FreshFixer eller ett filterpaket i varukorgen, fyll i dina uppgifter och följ stegen. Vi bekräftar din order när vi har sett betalningen.</p></details><details class="acc"><summary>Hur ångrar jag mitt köp?</summary><p>Du har 14 dagars ångerrätt från att du fick varan. Använd <a href="angra.html" style="text-decoration:underline">Ångra avtalet här</a>, så får du ett mottagningsbevis via e-post. Du behöver inte säga varför.</p></details><details class="acc"><summary>Vad gör jag om det är fel på varan?</summary><p>Tryck på Retur i menyn, fyll i ordernummer, namn och e-post och skicka förfrågan till oss. Vi svarar med hur du skickar tillbaka produkten.</p></details><details class="acc"><summary>Hur kontaktar jag er?</summary><p>Mejla uf.freshfix@gmail.com eller skriv till oss på Instagram: @freshfix.uf.</p></details></div><div class="faqbuy rv"><p><b>Redo för ett fräschare kylskåp?</b> Fri frakt över 500 kr och 14 dagars ångerrätt.</p><div class="acts"><button class="btn p add" data-k="ff" type="button">Köp FreshFixer – 349 kr</button><button class="btn s add-bundle" type="button">Startpaket – 528 kr</button></div></div></div></section>
 
 <section class="has-ghost about" id="om-oss" data-bg="#FAFAF8">
  <div class="wrap">
@@ -638,12 +642,13 @@ footer{background:var(--natt)}
    <div><h3>Utforska</h3><ul><li><a href="#produkt">Produkten</a></li><li><a href="#sa-fungerar-det">Så fungerar det</a></li><li><a href="#hallbart">Hållbarhet</a></li><li><a href="#om-oss">Om oss</a></li><li><a href="#faq">Vanliga frågor</a></li><li><a href="#integritet" class="intl">Integritet</a></li><li><a href="#" id="cbopen">Cookieinställningar</a></li></ul></div>
    <div><h3>Kontakt</h3><ul id="contact"></ul></div>
   </div>
+  <div class="villk"><a class="btn" href="angra.html">Ångra avtalet här</a><a href="kopvillkor.html">Köpvillkor</a><a href="kopvillkor.html#blankett">Ångerblankett</a></div>
   <details class="acc" id="integritet" style="margin-top:2.5rem"><summary>Integritet och personuppgifter</summary><div class="pv">
 <p><b>Vilka uppgifter.</b> När du beställer, gör en retur eller kontaktar oss lämnar du namn, e-post, adress och eventuellt telefonnummer. Vi ser också din Swish-betalning.</p>
-<p><b>Varför.</b> Vi använder uppgifterna bara för att hantera din beställning, retur eller fråga. Väljer du påminnelse om filterbyte använder vi din e-post eller ditt mobilnummer till det, tills du säger stopp. Vi säljer aldrig uppgifterna och använder dem inte för reklam.</p>
-<p><b>Vilka som får ta del av dem.</b> Bara vi i FreshFix UF, och PostNord när vi skickar ditt paket. Godkänner du cookies får Google statistik om ditt besök.</p>
-<p><b>Hur länge.</b> Så länge det behövs för beställningen och vår bokföring.</p><p><b>Cookies.</b> Varukorgen sparas i din webbläsare så att den finns kvar. Cookies för statistik (Google Analytics) och marknadsföring (Google Ads) används bara om du godkänner dem. Du kan ändra ditt val när som helst under Cookieinställningar längst ner på sidan.</p>
-<p><b>Dina rättigheter.</b> Mejla <a href="mailto:uf.freshfix@gmail.com">uf.freshfix@gmail.com</a> om du vill se, rätta eller radera dina uppgifter.</p>
+<p><b>Varför.</b> Vi använder uppgifterna bara för att hantera din beställning, retur eller fråga. Väljer du påminnelse om filterbyte använder vi din e-post eller ditt mobilnummer till det, tills du säger stopp. Vi säljer aldrig uppgifterna och använder dem inte för reklam. Vi behöver uppgifterna för att uppfylla köpet och följa lagen, till exempel om bokföring och ångerrätt. Påminnelser skickar vi bara om du har sagt ja.</p>
+<p><b>Vilka som får ta del av dem.</b> Bara vi i FreshFix UF, och PostNord när vi skickar ditt paket. Beställningar och meddelanden om ångrat köp sparas hos vårt webbhotell one.com, och vi får dem till vår e-post hos Google (Gmail). Godkänner du cookies får Google statistik om ditt besök.</p>
+<p><b>Hur länge.</b> Så länge det behövs för beställningen, dina rättigheter som kund och vår bokföring. En beställning som du har påbörjat men inte slutfört raderas efter 30 dagar.</p><p><b>Cookies.</b> Varukorgen sparas i din webbläsare så att den finns kvar. Cookies för statistik (Google Analytics) och marknadsföring (Google Ads) används bara om du godkänner dem. Du kan ändra ditt val när som helst under Cookieinställningar längst ner på sidan.</p>
+<p><b>Dina rättigheter.</b> Mejla <a href="mailto:uf.freshfix@gmail.com">uf.freshfix@gmail.com</a> om du vill se, rätta eller radera dina uppgifter. Är du inte nöjd kan du klaga hos Integritetsskyddsmyndigheten, <a href="https://www.imy.se" target="_blank" rel="noopener">imy.se</a>.</p>
 </div></details>
   <p class="legal">FreshFix UF – ett ungdomsföretag drivet av elever på Lundellska skolan, Uppsala.</p>
  </div>
@@ -690,7 +695,7 @@ addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(run)}},
  <h2>Varukorg</h2>
  <div id="empty" style="text-align:center;padding:1.5rem 0"><div class="eico" aria-hidden="true"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M14 6h20v36H14z"/><path d="M14 22h20M18 12v6M18 27v8"/></svg></div><h3 style="font-size:1.5rem;margin:1.2rem 0 .5rem">Oj, din varukorg är tom</h3><p style="margin:0 auto 1.4rem">Lägg till FreshFixer så börjar du med ett fräschare kylskåp – det tar bara en sekund.</p><a class="btn p" id="shop" href="#produkt">Gå till FreshFixer</a></div>
   <div id="flow" hidden>
-  <ol class="sind" aria-hidden="true"><li></li><li></li><li></li></ol>
+  <ol class="sind" aria-hidden="true"><li></li><li></li></ol>
   <p class="slab" id="slab"></p>
   <div id="s1">
    <div id="rows"></div>
@@ -707,13 +712,13 @@ addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(run)}},
     <div id="addr"><label for="ad">Gatuadress</label><input id="ad" autocomplete="street-address" maxlength="100" aria-describedby="e-ad"><div class="err" id="e-ad" role="alert"></div>
     <div class="two"><div><label for="pn">Postnummer</label><input id="pn" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="753 10" aria-describedby="e-pn"><div class="err" id="e-pn" role="alert"></div></div>
     <div><label for="ort">Ort</label><input id="ort" autocomplete="address-level2" maxlength="60" aria-describedby="e-ort"><div class="err" id="e-ort" role="alert"></div></div></div></div>
-    <p class="note">Vi använder uppgifterna bara för att hantera din beställning. <a href="#integritet" class="intl" style="text-decoration:underline">Läs mer om integritet</a></p>
-    <button class="btn p wide" type="submit">Fortsätt</button>
+    <p class="note">Betala med Swish. Vi levererar inom Sverige. Vi använder uppgifterna bara för att hantera din beställning. <a href="#integritet" class="intl" style="text-decoration:underline">Läs mer om integritet</a></p>
+    <button class="btn p wide" type="submit">Fortsätt till betalningen</button>
    </form>
   </div>
   <div id="s2" hidden>
    <h3 class="sh" tabindex="-1">Skicka beställningen till oss</h3>
-   <p>Sista steget: skicka beställningen till oss så att vi vet vart din beställning ska. Utan mejlet kan vi inte koppla betalningen till dig.</p>
+   <p class="hint" style="margin:0 0 1rem" role="alert">Beställningen gick inte att skicka automatiskt. Mejla den till oss här i stället, så att vi vet vart paketet ska. Du behöver inte betala igen.</p>
    <div class="sum" id="sum2"></div>
    <div class="mopts">
     <a class="btn p wide mlink" id="oml" href="#">Skicka med din mejlapp</a>
@@ -728,6 +733,7 @@ addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(run)}},
   <div id="s3" hidden>
    <h3 class="sh" tabindex="-1">Betala med Swish</h3>
    <div class="paybox"><div><span>Belopp</span><b id="pa"></b></div><div><span>Meddelande</span><b id="pr"></b></div><div><span>Swish-nummer</span><b id="pn2"></b></div></div>
+   <p class="note" style="margin:0 0 1rem">När du betalar köper du varorna och godkänner våra <a href="kopvillkor.html" target="_blank" style="text-decoration:underline">köpvillkor</a>. Du har <a href="kopvillkor.html#angerratt" target="_blank" style="text-decoration:underline">14 dagars ångerrätt</a>.</p>
    <a class="btn p wide" id="sw" href="#" rel="noopener">Öppna Swish</a>
    <div class="swq"><div id="qrd"></div><p>Betalar du från datorn: scanna koden med kameran eller Swish-appen. Belopp och meddelande är redan ifyllda och låsta, så att inget blir fel.</p></div>
    <div class="mrow"><button class="btn wide" type="button" id="cp">Kopiera nummer</button><button class="btn wide" type="button" id="cr">Kopiera meddelande</button></div>
@@ -740,14 +746,15 @@ addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(run)}},
     </div>
    </div>
    <label class="chk"><input type="checkbox" id="paid"><span>Jag har betalat <b id="pa2"></b> med meddelandet <b id="pr2"></b></span></label>
-   <button class="btn p wide" type="button" id="fin" disabled>Fortsätt och skicka beställningen</button>
+   <button class="btn p wide" type="button" id="fin" disabled>Skicka beställningen</button>
    <button class="lnk" type="button" id="back2">Ändra uppgifter</button>
   </div>
   <div id="s4" hidden>
    <div class="okico" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 25l8 8 16-17"/></svg></div>
    <h3 class="sh" tabindex="-1">Tack för din beställning!</h3>
-   <p>Ditt ordernummer är <b id="dref"></b>. Spara det, du behöver det vid en eventuell retur.</p>
-   <p>Vi stämmer av betalningen mot mejlet och bekräftar via e-post när din FreshFixer är på väg.</p>
+   <p>Ditt ordernummer är <b id="dref"></b>. Spara det. Du behöver det om du vill <a href="angra.html" style="text-decoration:underline">ångra köpet</a> eller reklamera.</p>
+   <p id="dmsg"></p>
+   <p>Vi kontrollerar din Swish-betalning och mejlar dig när paketet är på väg.</p>
    <button class="btn p wide" type="button" id="dc">Klart</button>
   </div>
  </div>
@@ -795,7 +802,7 @@ d.querySelectorAll(".eml-a").forEach(function(a){a.textContent=E;a.href="mailto:
 /* ---------- tillstånd (sparas i webbläsaren tills ordern är klar) ---------- */
 function load(){try{var s=JSON.parse(localStorage.getItem(K));if(s&&typeof s==="object")return s}catch(e){}return null}
 function cq(n){n=Math.floor(+n||0);return n<0?0:n>MAX?MAX:n}function cnt(){return st.it.ff+st.it.fp}
-var st=load()||{};var it0=st.it&&typeof st.it==="object"?st.it:{ff:st.q};st.it={ff:cq(it0.ff),fp:cq(it0.fp)};delete st.q;if(!st.f||typeof st.f!=="object")st.f={};if([1,2,3,4].indexOf(st.step)<0)st.step=1;st.ship="post";if(!st.rem||typeof st.rem!=="object")st.rem={};st.rem={on:!!st.rem.on,via:st.rem.via=="sms"?"sms":"mail",tel:typeof st.rem.tel=="string"?st.rem.tel.slice(0,20):""};if(typeof st.ref!=="string"||!/^FF-\d{6}-[A-Z0-9]{4}$/.test(st.ref))st.ref="";
+var st=load()||{};var it0=st.it&&typeof st.it==="object"?st.it:{ff:st.q};st.it={ff:cq(it0.ff),fp:cq(it0.fp)};delete st.q;if(!st.f||typeof st.f!=="object")st.f={};if([1,2,3,4].indexOf(st.step)<0)st.step=1;st.ship="post";if(!st.rem||typeof st.rem!=="object")st.rem={};st.rem={on:!!st.rem.on,via:st.rem.via=="sms"?"sms":"mail",tel:typeof st.rem.tel=="string"?st.rem.tel.slice(0,20):""};if(typeof st.ref!=="string"||!/^FF-\d{6}-[A-Z0-9]{4}$/.test(st.ref))st.ref="";if(typeof st.key!=="string"||!/^[a-f0-9]{32}$/.test(st.key))st.key="";
 if(st.step>1&&(!st.ref||!cnt())&&st.step<4)st.step=1;
 function save(){try{if(st.step==4||(!cnt()&&st.step==1&&!Object.keys(st.f).length))localStorage.removeItem(K);else localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
 function mkRef(){var c="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",r="",a=new Uint32Array(4);try{crypto.getRandomValues(a)}catch(e){for(var j=0;j<4;j++)a[j]=Math.floor(Math.random()*1e9)}for(var i=0;i<4;i++)r+=c[a[i]%c.length];
@@ -818,8 +825,17 @@ function items(){return["ff","fp"].filter(function(k){return st.it[k]>0})}
 function short(){return items().map(function(k){return st.it[k]+" st "+(k=="ff"?"FreshFixer":"filterpaket")}).join(", ")}
 function orderText(){var f=st.f;return"Hej FreshFix UF!\n\nJag vill beställa:\n\nOrdernummer: "+st.ref+"\n\nProdukter:\n"+items().map(function(k){return"- "+st.it[k]+" st "+NM[k]+" à "+PR[k]+" kr"}).join("\n")+"\nFrakt: "+lev()+"\n\nBelopp totalt: "+kr(total())+"\nBetalning: Betalt med Swish till "+swfmt(SW)+" med meddelandet "+st.ref+"\nPåminnelse om filterbyte: "+remText()+"\n\nNamn: "+one(f.nm,80)+"\nE-post: "+one(f.em,120)+(one(f.tel,20)?"\nTelefon: "+one(f.tel,20):"")+(st.ship=="pickup"?"\nLeverans: Jag hämtar i Uppsala. Mejla mig om tid och plats.":"\nAdress: "+one(f.ad,100)+"\nPostnummer och ort: "+one(f.pn,6)+" "+one(f.ort,60))+"\n\nHälsningar\n"+one(f.nm,80)}
 function subj(){return"Beställning "+st.ref+" – "+short()}
+/* ---------- skicka till servern (api/bestall.php) ---------- */
+function mkKey(){var r="",a=new Uint8Array(16);try{crypto.getRandomValues(a)}catch(e){for(var j=0;j<16;j++)a[j]=Math.floor(Math.random()*256)}for(var i=0;i<16;i++)r+=("0"+a[i].toString(16)).slice(-2);return r}
+function send(steg,cb){var f=st.f,done=false;function end(r){if(done)return;done=true;clearTimeout(t);if(cb)cb(r)}var t=setTimeout(function(){end(null)},20000);
+ if(!st.key){st.key=mkKey();save()}
+ try{fetch("api/bestall.php",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({steg:steg,ref:st.ref,nyckel:st.key,varor:{ff:st.it.ff,fp:st.it.fp},total:total(),
+  kund:{namn:one(f.nm,80),epost:one(f.em,120),telefon:one(f.tel,20),adress:one(f.ad,100),postnr:one(f.pn,6),ort:one(f.ort,60)},paminnelse:{pa:st.rem.on,via:st.rem.via,tel:one(st.rem.tel,20)}})})
+  .then(function(r){return r.json()}).then(function(j){end(j&&j.ok===true?j:null)}).catch(function(){end(null)})}catch(e){end(null)}}
+function finish(msg){if(window.ffTrack){var it=items().map(function(x){return{item_id:x=="ff"?"FF-1":"FF-FP3",item_name:NM[x],price:PR[x],quantity:st.it[x]}});window.ffTrack("purchase",{transaction_id:st.ref,currency:"SEK",value:total(),shipping:ship(),items:it})}
+ $("dmsg").textContent=msg;go(4)}
 /* ---------- vy ---------- */
-var dr=$("cart"),ov=$("ov"),L=["Steg 1 av 3 · Antal och uppgifter","Steg 2 av 3 · Betala med Swish","Steg 3 av 3 · Skicka beställningen","Klart"],PN={1:"s1",2:"s3",3:"s2",4:"s4"};
+var dr=$("cart"),ov=$("ov"),L=["Steg 1 av 2 · Antal och uppgifter","Steg 2 av 2 · Betala med Swish","Mejla beställningen","Klart"],PN={1:"s1",2:"s3",3:"s2",4:"s4"};
 function render(focus){
  $("cc").textContent=st.step==4?0:cnt();$("sub").textContent=kr(sub());$("fr").textContent=cnt()&&!ship()?"Gratis":kr(ship());$("tot").textContent=kr(total());$("frh").textContent=!cnt()?"":ship()?"Handla för "+kr(FREE-sub())+" till så får du fri frakt.":"Du har fri frakt!";$("frh").classList.toggle("ok",cnt()>0&&!ship());
  d.querySelectorAll('input[name="ship"]').forEach(function(r){r.checked=r.value==st.ship});$("addr").hidden=st.ship=="pickup";
@@ -843,7 +859,7 @@ function render(focus){
  save()}
 function go(n){st.step=n;render(true)}
 function op(o){dr.classList.toggle("open",o);ov.classList.toggle("open",o);dr.setAttribute("aria-hidden",!o);if(o){render();$("close").focus()}else if(st.step==4)reset()}
-function reset(){st={it:{ff:0,fp:0},f:{},step:1,ref:"",ship:"post",rem:{on:false,via:"mail",tel:""}};F.forEach(function(k){$(k).value="";$(k).classList.remove("bad");$("e-"+k).classList.remove("on")});T={};render()}
+function reset(){st={it:{ff:0,fp:0},f:{},step:1,ref:"",key:"",ship:"post",rem:{on:false,via:"mail",tel:""}};F.forEach(function(k){$(k).value="";$(k).classList.remove("bad");$("e-"+k).classList.remove("on")});T={};render()}
 function setQ(k,n){n=cq(n);if(n===st.it[k])return;st.it[k]=n;if(st.step>1&&st.step<4){st.step=1;st.sent=false;st.paid=false}render()}
 /* ---------- händelser ---------- */
 d.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".add");if(!b)return;var k=b.dataset.k=="fp"?"fp":"ff";if(st.step==4)reset();setQ(k,Math.max(1,st.it[k]+1));tr("add_to_cart",k,1);op(true)});
@@ -860,11 +876,11 @@ d.addEventListener("keydown",function(e){if(e.key=="Escape"&&dr.classList.contai
 var busy=false;
 $("order").addEventListener("submit",function(e){e.preventDefault();if(busy)return;if(!check(V,T))return;busy=true;
  F.forEach(function(k){st.f[k]=k=="em"?one($(k).value,120):$(k).value=one($(k).value,120)});
- if(!st.ref)st.ref=mkRef();st.sent=false;st.paid=false;tr("begin_checkout");go(2);busy=false});
+ if(!st.ref)st.ref=mkRef();st.sent=false;st.paid=false;tr("begin_checkout");go(2);send("start");busy=false});
 ["oml","ogm","oou"].forEach(function(i){$(i).addEventListener("click",function(){cpy(orderText(),{textContent:"",dataset:{l:"x"}});mailHint("ohint")})});
 $("ocp").onclick=function(){$("otxt").select();cpy(orderText(),this)};$("oca").onclick=function(){cpy(E,this)};
 $("sent").onchange=function(){st.sent=this.checked;$("to3").disabled=!this.checked;save()};
-$("to3").onclick=function(){if(st.sent&&st.paid){if(window.ffTrack){var it=items().map(function(x){return{item_id:x=="ff"?"FF-1":"FF-FP3",item_name:NM[x],price:PR[x],quantity:st.it[x]}});window.ffTrack("purchase",{transaction_id:st.ref,currency:"SEK",value:total(),shipping:ship(),items:it})}go(4)}};
+$("to3").onclick=function(){if(st.sent&&st.paid)finish("Beställningen gäller när ditt mejl har kommit fram till oss.")};
 $("back1").onclick=function(){go(2)};$("back2").onclick=function(){go(1)};
 $("cp").onclick=function(){cpy(SW,this)};$("cr").onclick=function(){cpy(st.ref,this)};
 $("paid").onchange=function(){st.paid=this.checked;$("fin").disabled=!this.checked;save()};
@@ -876,7 +892,12 @@ d.querySelectorAll('input[name="remvia"]').forEach(function(r){r.addEventListene
 $("remtel").addEventListener("input",function(){st.rem.tel=this.value;save();if($("remtel").classList.contains("bad"))remChk(1)});
 $("remtel").addEventListener("blur",function(){st.rem.tel=one(this.value,20);save();if(st.rem.tel)remChk(1)});
 function remChk(show){var ok=remOk(),e=$("e-remtel"),i=$("remtel");if(show){e.textContent=ok?"":"Skriv ett mobilnummer, till exempel 070-123 45 67, eller välj e-post.";e.classList.toggle("on",!ok);i.classList.toggle("bad",!ok);i.setAttribute("aria-invalid",!ok)}return ok}
-$("fin").onclick=function(){if(!st.paid)return;if(!remChk(1)){$("remtel").focus();return}st.sent=false;go(3)};
+$("fin").onclick=function(){if(!st.paid)return;if(!remChk(1)){$("remtel").focus();return}st.sent=false;
+ if(busy)return;busy=true;var b=this,o=b.textContent,ref=st.ref,lock=[b,$("back2"),$("paid"),$("remon")];lock.forEach(function(x){x.disabled=true});b.textContent="Skickar beställningen …";
+ send("klar",function(r){busy=false;b.textContent=o;lock.forEach(function(x){x.disabled=false});
+  if(st.ref!==ref||st.step!=2||!st.paid)return;
+  if(!r)return go(3);
+  finish(r.kundmejl?"Vi har mejlat en bekräftelse till "+one(st.f.em,120)+". Titta i skräpposten om du inte ser den.":"Vi har fått din beställning, men bekräftelsen gick inte att mejla. Skriv upp ordernumret.")})};
 $("dc").onclick=function(){op(false)};
 render();
 /* ---------- kontaktformulär ---------- */
@@ -930,12 +951,13 @@ var m=$("mail");if(m){m.href="#kontakt";m.hidden=false;m.removeAttribute("target
 <aside id="ret" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Retur">
  <button id="rclose" type="button" aria-label="Stäng retur">×</button>
  <div id="rform"><h2>Retur</h2>
-  <p>Så enkelt är det: fyll i uppgifterna, skicka dem till oss och vänta på vårt svar om hur du skickar tillbaka produkten.</p>
+  <p class="angr">Vill du ångra köpet? <a href="angra.html">Ångra avtalet här</a>. Du behöver inte säga varför.</p>
+  <p>Är det fel på varan? Fyll i uppgifterna, skicka dem till oss och vänta på vårt svar om hur du skickar tillbaka produkten.</p>
   <form id="rf" novalidate>
    <label for="ro">Ordernummer</label><input id="ro" placeholder="Till exempel FF-4821" autocomplete="off" aria-describedby="e-ro"><div class="err" id="e-ro" role="alert"></div>
    <label for="rn">Namn</label><input id="rn" autocomplete="name" aria-describedby="e-rn"><div class="err" id="e-rn" role="alert"></div>
    <label for="rm">E-post</label><input id="rm" type="email" autocomplete="email" aria-describedby="e-rm"><div class="err" id="e-rm" role="alert"></div>
-   <label for="rr">Varför returnerar du?</label><select id="rr"><option>Jag har ångrat mig</option><option>Produkten fungerar inte som jag väntat mig</option><option>Produkten skadades vid leverans</option><option>Annat</option></select>
+   <label for="rr">Varför returnerar du?</label><select id="rr"><option>Produkten fungerar inte som jag väntat mig</option><option>Produkten skadades vid leverans</option><option>Annat</option></select>
    <label for="rc">Kommentar (valfritt)</label><textarea id="rc" rows="3"></textarea>
    <p class="note">Nästa steg: du skickar returförfrågan till oss via e-post. Vi svarar med hur du skickar tillbaka produkten.</p>
    <button class="btn p" type="submit">Fortsätt till returförfrågan</button>
@@ -966,6 +988,7 @@ $("rcp").onclick=function(){var t=$("rtxt");t.select();this.textContent=cpy(t.va
 $("rca").onclick=function(){this.textContent=cpy(E)?"Kopierat":E};
 })();</script>
 <script>(function(){var d=document,$=function(i){return d.getElementById(i)};
+if(location.hash=="#integritet"){$("integritet").open=true;addEventListener("load",function(){$("integritet").scrollIntoView({block:"center"})})}
 d.querySelectorAll(".intl").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();if($("cart").classList.contains("open"))$("close").click();if($("ret").classList.contains("open"))$("rclose").click();var x=$("integritet");x.open=true;setTimeout(function(){x.scrollIntoView({behavior:"smooth",block:"center"})},350)})})})();</script>
 <script>(function(){
 var d=document,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
